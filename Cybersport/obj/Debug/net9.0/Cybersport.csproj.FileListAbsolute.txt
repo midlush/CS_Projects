@@ -1,0 +1,14 @@
+C:\Users\aaaaa\source\repos\Cybersport\Cybersport\obj\Debug\net9.0\Cybersport.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aaaaa\source\repos\Cybersport\Cybersport\obj\Debug\net9.0\Cybersport.AssemblyInfoInputs.cache
+C:\Users\aaaaa\source\repos\Cybersport\Cybersport\obj\Debug\net9.0\Cybersport.AssemblyInfo.cs
+C:\Users\aaaaa\source\repos\Cybersport\Cybersport\obj\Debug\net9.0\Cybersport.csproj.CoreCompileInputs.cache
+C:\Users\aaaaa\source\repos\Cybersport\Cybersport\bin\Debug\net9.0\Cybersport.exe
+C:\Users\aaaaa\source\repos\Cybersport\Cybersport\bin\Debug\net9.0\Cybersport.deps.json
+C:\Users\aaaaa\source\repos\Cybersport\Cybersport\bin\Debug\net9.0\Cybersport.runtimeconfig.json
+C:\Users\aaaaa\source\repos\Cybersport\Cybersport\bin\Debug\net9.0\Cybersport.dll
+C:\Users\aaaaa\source\repos\Cybersport\Cybersport\bin\Debug\net9.0\Cybersport.pdb
+C:\Users\aaaaa\source\repos\Cybersport\Cybersport\obj\Debug\net9.0\Cybersport.dll
+C:\Users\aaaaa\source\repos\Cybersport\Cybersport\obj\Debug\net9.0\refint\Cybersport.dll
+C:\Users\aaaaa\source\repos\Cybersport\Cybersport\obj\Debug\net9.0\Cybersport.pdb
+C:\Users\aaaaa\source\repos\Cybersport\Cybersport\obj\Debug\net9.0\Cybersport.genruntimeconfig.cache
+C:\Users\aaaaa\source\repos\Cybersport\Cybersport\obj\Debug\net9.0\ref\Cybersport.dll

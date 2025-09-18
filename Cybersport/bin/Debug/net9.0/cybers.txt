@@ -1,0 +1,10 @@
+Nick     Team   Maps Fpower  KD  Earning   State  Role
+s1mple BC.Game 1796 97 1,33 1555908 InTeam AWP
+magixx Team_Spirit 1097 37 1,04 785844 Benched Rifler  
+kyousuke Falcons 283 99 1,22 51010 InTeam Rifler
+zont1x Team_Spirit 746 60 1,05 779751 Benched Rifler
+donk Team_Spirit 638 99 1,29 776081 InTeam Rifler
+tN1R Team_Spirit 826 76 1,10 92526 InTeam Rifler
+alexib NaVi 1490 34 0,94 859623 InTeam Captain
+ZywOo Vitality 1512 98 1,39 1486854 InTeam AWP
+molodoy Furia 234 87 1,33 39364 InTeam AWP
